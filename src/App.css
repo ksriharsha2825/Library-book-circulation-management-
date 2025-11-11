@@ -1,38 +1,128 @@
-.App {
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f6ff;
+  color: #3a0063;
+}
+
+.header {
+  background-color: #5e17eb;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 1.8em;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  background-color: #3a0063;
+  padding: 10px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #c5a3ff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(58, 0, 99, 0.2);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h2 {
+  color: #5e17eb;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.footer {
+  background-color: #3a0063;
   color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+  font-size: 0.9em;
 }
 
-.App-link {
-  color: #61dafb;
+.page-container {
+  background-color: #f9f5ff;
+  color: #3d0066;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  width: 90%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.page-title {
+  color: #3d0066;
+  text-align: center;
 }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  border: 1px solid #b38cd9;
+  text-align: center;
+}
+
+.table th {
+  background-color: #d1b3ff;
+  color: #3d0066;
+}
+
+.button {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #520a8b;
+}
+
+.input {
+  border: 1px solid #b38cd9;
+  padding: 8px;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.page-container {
+  background-color: #f9f5ff;
+  color: #3d0066;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  width: 90%;
+}
+.page-title { text-align: center; color: #3d0066; }
+.input { border: 1px solid #b38cd9; padding: 8px; border-radius: 8px; margin-right: 10px; }
+.button { background: #6a0dad; color: white; border: none; padding: 8px 14px; border-radius: 8px; cursor: pointer; }
+.button:hover { background: #520a8b; }
+.table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+.table th, .table td { border: 1px solid #b38cd9; padding: 8px; text-align: center; }
+.table th { background: #d1b3ff; }
+
