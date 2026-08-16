@@ -1,8 +1,12 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
+#include
+node_modules/
 .env
+build/
+coverage/
+
+# dependencies
 /.pnp
 .pnp.js
 
