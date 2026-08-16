@@ -8,12 +8,14 @@ app.use(cors());
 app.use(express.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 
+require("dotenv").config();
+
 // 🗃️ MySQL Connection
 const db = mysql.createConnection({
-  host: "localhost",
-  user: "root",              // change if needed
-  password: "Sriharsha@2825", // change if needed
-  database: "lib_man",
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME,
 });
 
 db.connect((err) => {
